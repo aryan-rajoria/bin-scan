@@ -1,0 +1,7 @@
+trials/files-large/* filter=lfs diff=lfs merge=lfs -text
+trials/files-large/** filter=lfs diff=lfs merge=lfs -text
+trials/files-large/*/* filter=lfs diff=lfs merge=lfs -text
+binary_match/node filter=lfs diff=lfs merge=lfs -text
+binary_match/node-v22.14.0-linux-x64.tar.xz filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text
+*.db filter=lfs diff=lfs merge=lfs -text
